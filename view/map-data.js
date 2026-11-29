@@ -1020,5 +1020,13 @@ window.pointLinks = [
     lat: 36.020286,
     lng: 138.081332,
     url: "https://suwa.info/pages/十二ノ后遺跡/"
+  },
+  {
+    name: "女帝垣外遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.0204552675882,
+    lng: 138.08350040398958,
+    url: "https://suwa.info/pages/女帝垣外遺跡/"
   }
 ];
