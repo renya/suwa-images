@@ -1036,5 +1036,21 @@ window.pointLinks = [
     lat: 36.020272,
     lng: 138.083630,
     url: "https://suwa.info/pages/女帝塚遺跡/"
+  },
+  {
+    name: "駒形遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.040319,
+    lng: 138.18891,
+    url: "https://suwa.info/pages/駒形遺跡/"
+  },
+  {
+    name: "上之段遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.043682,
+    lng: 138.226097,
+    url: "https://suwa.info/pages/上之段遺跡/"
   }
 ];
