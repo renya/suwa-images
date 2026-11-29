@@ -1052,5 +1052,13 @@ window.pointLinks = [
     lat: 36.043682,
     lng: 138.226097,
     url: "https://suwa.info/pages/上之段遺跡/"
+  },
+  {
+    name: "八島湿原",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.120171,
+    lng: 138.161477,
+    url: "https://shimosuwa.info/pages/八島湿原/"
   }
 ];
