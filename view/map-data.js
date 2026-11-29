@@ -977,8 +977,8 @@ window.pointLinks = [
     name: "八ヶ岳美術館",
     type: ["jomon"],
     _note: "with link from pages",
-    lat: 35.96787192085613,
-    lng: 138.2771509121255,
+    lat: 35.968295,
+    lng: 138.276826,
     url: "https://suwa.info/pages/八ヶ岳美術館/"
   },
   {
