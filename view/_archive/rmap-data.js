@@ -17,7 +17,7 @@ window.pointLinks = [
   },
    {
     name: "LEISURES HIKE&CAMP&LONGTRAIL SPECIALITY",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 36.35247558640362,
     lng: 137.91705342251532,
@@ -25,7 +25,7 @@ window.pointLinks = [
   },
    {
     name: "TREKVOGEL",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 36.33988794468173,
     lng: 137.8829373933061,
@@ -33,7 +33,7 @@ window.pointLinks = [
   },
    {
     name: "itomizu",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 36.39090354470812,
     lng: 137.8639502644515,
@@ -41,7 +41,7 @@ window.pointLinks = [
   },
    {
     name: "YAU Azumino Outdoor Gear & Equipment",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 36.379295825556795,
     lng: 137.83440481621463,
@@ -49,7 +49,7 @@ window.pointLinks = [
   },
    {
     name: "CLAMP伊那店",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 35.846332508177966,
     lng: 137.96728111317336,
@@ -57,7 +57,7 @@ window.pointLinks = [
   },
    {
     name: "ELK",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 35.65021401952255,
     lng: 138.5378617790328,
@@ -65,7 +65,7 @@ window.pointLinks = [
   },
    {
     name: "Sunday",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 35.645841434713525,
     lng: 138.55623821318375,
@@ -73,7 +73,7 @@ window.pointLinks = [
   },
    {
     name: "NEXT_MOUNTAIN",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 35.70935506094941,
     lng: 138.4502807439884,
@@ -81,7 +81,7 @@ window.pointLinks = [
   },
    {
     name: "MoonlightGear_東京店",
-    type: ["outdoor-shops"],
+    type: ["outdoor-shops", "rmap"],
     _note: "with link from pages",
     lat: 35.6928936582447,
     lng: 139.7769244148425,
