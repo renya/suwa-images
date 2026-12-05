@@ -1076,5 +1076,13 @@ window.pointLinks = [
     lat: 36.149574462561056,
     lng: 138.20328042518668,
     url: "https://shimosuwa.info/pages/黒耀石体験ミュージアム/"
+  },
+  {
+    name: "原始・古代ロマン体験館",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.21700542901667,
+    lng: 138.24998585945082,
+    url: "https://shimosuwa.info/pages/原始・古代ロマン体験館/"
   }
 ];
