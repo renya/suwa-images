@@ -1108,5 +1108,21 @@ window.pointLinks = [
     lat: 36.105082386295706,
     lng: 138.23293226432588,
     url: "https://suwa.info/pages/御座岩岩陰遺跡/"
+  },
+  {
+    name: "車山湿原",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.106997488734216,
+    lng: 138.19738132623027,
+    url: "https://suwa.info/pages/車山湿原/"
+  },
+  {
+    name: "踊場湿原",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.08231694430423,
+    lng: 138.15830072491582,
+    url: "https://suwa.info/pages/踊場湿原/"
   }
 ];
