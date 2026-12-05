@@ -1084,5 +1084,29 @@ window.pointLinks = [
     lat: 36.21700542901667,
     lng: 138.24998585945082,
     url: "https://shimosuwa.info/pages/原始・古代ロマン体験館/"
+  },
+  {
+    name: "追分遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.13723528673349,
+    lng: 138.2296769134345,
+    url: "https://shimosuwa.info/pages/追分遺跡/"
+  },
+  {
+    name: "星糞峠黒耀石原産地遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.15183628385667,
+    lng: 138.21089095307843,
+    url: "https://shimosuwa.info/pages/星糞峠黒耀石原産地遺跡/"
+  },
+  {
+    name: "御座岩岩陰遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.105082386295706,
+    lng: 138.23293226432588,
+    url: "https://suwa.info/pages/御座岩岩陰遺跡/"
   }
 ];
