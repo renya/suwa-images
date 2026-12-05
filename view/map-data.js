@@ -1060,5 +1060,21 @@ window.pointLinks = [
     lat: 36.120171,
     lng: 138.161477,
     url: "https://shimosuwa.info/pages/八島湿原/"
+  },
+  {
+    name: "男女倉遺跡群",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.15116691591514,
+    lng: 138.1757106693991,
+    url: "https://shimosuwa.info/pages/男女倉遺跡群/"
+  },
+  {
+    name: "黒耀石体験ミュージアム",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.149574462561056,
+    lng: 138.20328042518668,
+    url: "https://shimosuwa.info/pages/黒耀石体験ミュージアム/"
   }
 ];
