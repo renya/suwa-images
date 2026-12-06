@@ -1219,5 +1219,13 @@ window.pointLinks = [
     lat: 36.23599462146285,
     lng: 138.24836439223228,
     url: "https://shimosuwa.info/pages/歴史の道_広場/"
+  },
+  {
+    name: "梨久保遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.088255882939606,
+    lng: 138.06019384243334,
+    url: "https://suwa.info/pages/梨久保遺跡/"
   }
 ];
