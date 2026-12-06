@@ -1130,7 +1130,7 @@ window.pointLinks = [
     type: ["outdoor-shops"],
     lat: 35.99236707304472,
     lng: 138.15245430974952,
-    url: "http://www.renya.com/pages/outdoor-shops/#Eightdoor"
+    url: "https://suwa.info/pages/Eightdoor/"
   },
    {
     name: "HIKE",
@@ -1138,7 +1138,7 @@ window.pointLinks = [
     _note: "with link from pages",
     lat: 35.97275511815591,
     lng: 138.24147343492228,
-    url: "http://www.renya.com/pages/outdoor-shops/#HIKE"
+    url: "https://suwa.info/pages/HIKE/"
   },
    {
     name: "LEISURES HIKE&CAMP&LONGTRAIL SPECIALITY",
@@ -1211,5 +1211,13 @@ window.pointLinks = [
     lat: 35.6928936582447,
     lng: 139.7769244148425,
     url: "http://www.renya.com/pages/outdoor-shops/#moonlightgear_tokyo"
+  },
+  {
+    name: "歴史の道_広場",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 36.23599462146285,
+    lng: 138.24836439223228,
+    url: "https://shimosuwa.info/pages/歴史の道_広場/"
   }
 ];
