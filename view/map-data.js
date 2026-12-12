@@ -1227,5 +1227,21 @@ window.pointLinks = [
     lat: 36.088255882939606,
     lng: 138.06019384243334,
     url: "https://suwa.info/pages/梨久保遺跡/"
+  },
+  {
+    name: "居平遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 35.886219,
+    lng: 138.265779,
+    url: "https://suwa.info/pages/居平遺跡/"
+  },
+  {
+    name: "唐渡宮遺跡",
+    type: ["jomon"],
+    _note: "with link from pages",
+    lat: 35.88807298183984,
+    lng: 138.2657975175994,
+    url: "https://suwa.info/pages/唐渡宮遺跡/"
   }
 ];
