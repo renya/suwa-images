@@ -1243,5 +1243,13 @@ window.pointLinks = [
     lat: 35.88807298183984,
     lng: 138.2657975175994,
     url: "https://suwa.info/pages/唐渡宮遺跡/"
+  },
+  {
+    name: "金生遺跡",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 35.848031,
+    lng: 138.385565,
+    url: "https://www.renya.com/pages/金生遺跡/"
   }
 ];
