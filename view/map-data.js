@@ -1251,5 +1251,21 @@ window.pointLinks = [
     lat: 35.848031,
     lng: 138.385565,
     url: "https://www.renya.com/pages/金生遺跡/"
+  },
+  {
+    name: "北杜市考古資料館",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 35.85815839344581,
+    lng: 138.38558650482776,
+    url: "https://www.renya.com/pages/北杜市考古資料館/"
+  },
+  {
+    name: "梅之木遺跡",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 35.789077,
+    lng: 138.463777,
+    url: "https://www.renya.com/pages/梅之木遺跡/"
   }
 ];
