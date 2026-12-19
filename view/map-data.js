@@ -1275,5 +1275,13 @@ window.pointLinks = [
     lat: 36.104083113076356,
     lng: 137.94124473353747,
     url: "https://www.renya.com/pages/hiraide-site/"
+  },
+  {
+    name: "平出博物館",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 36.0991937975443,
+    lng: 137.93898701805642,
+    url: "https://www.renya.com/pages/hiraide-museum/"
   }
 ];
