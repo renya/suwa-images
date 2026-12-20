@@ -1283,5 +1283,37 @@ window.pointLinks = [
     lat: 36.0991937975443,
     lng: 137.93898701805642,
     url: "http://www.renya.com/pages/hiraide-museum/"
+  },
+  {
+    name: "五一わいん",
+    type: ["wine", "sake", "rmap"],
+    _note: "with link from pages",
+    lat: 36.11370665143558,
+    lng: 137.9305187314479,
+    url: "http://www.renya.com/pages/goichi-wine/"
+  },
+  {
+    name: "井筒ワイン",
+    type: ["wine", "sake", "rmap"],
+    _note: "with link from pages",
+    lat: 36.11390544966187,
+    lng: 137.93098766164528,
+    url: "http://www.renya.com/pages/izutsu-wine/"
+  },
+  {
+    name: "信濃ワイン",
+    type: ["wine", "sake", "rmap"],
+    _note: "with link from pages",
+    lat: 36.10960961700819,
+    lng: 137.9231626994136,
+    url: "http://www.renya.com/pages/sinano-wine/"
+  },
+  {
+    name: "サンサンワイナリー",
+    type: ["wine", "sake", "rmap"],
+    _note: "with link from pages",
+    lat: 36.09925627325202,
+    lng: 138.00086079245517,
+    url: "http://www.renya.com/pages/sunsunwinery/"
   }
 ];
