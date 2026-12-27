@@ -1315,5 +1315,13 @@ window.pointLinks = [
     lat: 36.09925627325202,
     lng: 138.00086079245517,
     url: "http://www.renya.com/pages/sunsunwinery/"
+  },
+  {
+    name: "韮崎市民俗資料館",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 36.09925627325202,
+    lng: 138.00086079245517,
+    url: "http://www.renya.com/pages/nirasaki-folk-museum/"
   }
 ];
