@@ -1323,5 +1323,13 @@ window.pointLinks = [
     lat: 36.09925627325202,
     lng: 138.00086079245517,
     url: "http://www.renya.com/pages/nirasaki-folk-museum/"
+  },
+  {
+    name: "韮崎市ふるさと偉人資料館",
+    type: ["jomon", "rmap"],
+    _note: "with link from pages",
+    lat: 35.7113611810453,
+    lng: 138.45033333415435,
+    url: "http://www.renya.com/pages/nirasaki-ijin/"
   }
 ];
